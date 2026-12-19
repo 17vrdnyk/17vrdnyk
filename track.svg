@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 266" role="img" aria-label="Varad Naik — Robotics and embedded systems">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#274057"/></pattern></defs>
+<rect width="1080" height="266" rx="20" fill="#091523"/>
+<rect width="1080" height="266" rx="20" fill="url(#grid)"/>
+<path d="M550 266V157Q550 85 622 85H670C780 85 709 210 819 210H946A74 74 0 0 0 946 62H891Q829 62 829 0" stroke="#254359" stroke-width="34" fill="none"/>
+<path d="M550 266V157Q550 85 622 85H670C780 85 709 210 819 210H946A74 74 0 0 0 946 62H891Q829 62 829 0" stroke="#54edcf" stroke-width="5" fill="none"/>
+<g transform="translate(847 210)"><rect x="-30" y="-42" width="44" height="84" rx="9" fill="#9aabc2"/><rect x="-43" y="-30" width="76" height="60" rx="10" fill="#102536" stroke="#54edcf" stroke-width="3"/><path d="M-21-11L0 0-21 11" fill="none" stroke="#fff" stroke-width="5"/><rect x="22" y="-36" width="17" height="72" rx="5" fill="#f6fafc"/><circle cx="30.5" cy="-26" r="5" fill="#132438"/><circle cx="30.5" cy="-13" r="5" fill="#132438"/><circle cx="30.5" cy="0" r="5" fill="#f66732"/><circle cx="30.5" cy="13" r="5" fill="#132438"/><circle cx="30.5" cy="26" r="5" fill="#132438"/></g>
+<g font-family="monospace" fill="#54edcf"><text x="54" y="66" font-size="18" letter-spacing="4">@17VRDNYK</text><text x="50" y="151" fill="#f6fafc" font-family="Arial,sans-serif" font-weight="700" font-size="76">Varad Naik</text><text x="54" y="207" font-size="22" fill="#c2d7e8">Robotics + Embedded Systems</text></g></svg>
