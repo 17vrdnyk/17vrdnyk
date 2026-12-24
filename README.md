@@ -4,7 +4,18 @@
 <a href="https://github.com/17vrdnyk/Portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/01-Portfolio-55eaca?style=for-the-badge"/></a>
 <a href="https://github.com/17vrdnyk/RoboticsJobsInJapan"><img alt="Career Atlas" src="https://img.shields.io/badge/02-Career_Atlas-ff9977?style=for-the-badge"/></a>
 <a href="https://17vrdnyk.github.io/Learn-Japanese-/"><img alt="Living Japanese" src="https://img.shields.io/badge/03-Living_Japanese-ff99bd?style=for-the-badge"/></a>
+<a href="https://github.com/17vrdnyk/EyeGaze-Studio"><img alt="EyeGaze Studio" src="https://img.shields.io/badge/04-EyeGaze_Studio-78f2cd?style=for-the-badge"/></a>
 </p>
+
+## Featured project　／　注目のプロジェクト
+
+### [EyeGaze Studio · Wearable gaze control](https://github.com/17vrdnyk/EyeGaze-Studio)
+
+My final-year project explores hands-free computer control. A camera on the glasses tracks the pupil while an MPU6050 measures head turns. The wearer can point with their gaze and click by holding it steady or tilting their head.
+
+卒業研究で、視線と頭の動きでパソコンを操作する眼鏡を開発しています。見つめるか、頭を傾けるとクリックできます。
+
+**[Try the calibration preview](https://17vrdnyk.github.io/EyeGaze-Studio/)**　·　[How it works](https://github.com/17vrdnyk/EyeGaze-Studio#how-gaze-becomes-a-mouse-report)　·　[Build guide](https://github.com/17vrdnyk/EyeGaze-Studio/blob/main/docs/Windows.md)
 
 ## Robotics on the track　／　ライントレース
 
